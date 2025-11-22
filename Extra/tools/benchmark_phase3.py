@@ -109,7 +109,7 @@ def main():
     queries_data = [
         {
             "orders": [{"order_id": i, "pickup": i*4, "dropoff": i*4+1} for i in range(15)],
-            "fleet": {"num_delievery_guys": 3, "depot_node": 0}
+            "fleet": {"num_delivery_guys": 3, "depot_node": 0}
         }
     ]
     

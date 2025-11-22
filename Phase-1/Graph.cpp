@@ -8,6 +8,8 @@
 
 using namespace std;
 
+bool Graph::useHaversine = false;
+
 Graph::Graph() {}
 
 void Graph::addNode(const Node& node) {
@@ -27,6 +29,27 @@ void Graph::addEdge(const Edge& edge) {
 
 void Graph::finalize() {
     buildAdjacencyList();
+
+    // Auto-detect scale for distance metric
+    if (nodes.empty()) return;
+    
+    double min_lat = 90.0, max_lat = -90.0;
+    double min_lon = 180.0, max_lon = -180.0;
+    
+    for (const auto& [id, node] : nodes) {
+        if (node.lat < min_lat) min_lat = node.lat;
+        if (node.lat > max_lat) max_lat = node.lat;
+        if (node.lon < min_lon) min_lon = node.lon;
+        if (node.lon > max_lon) max_lon = node.lon;
+    }
+    
+    // If extent is > 0.1 degree (approx 11km), use Haversine for better accuracy
+    // This is a conservative threshold.
+    if ((max_lat - min_lat) > 0.1 || (max_lon - min_lon) > 0.1) {
+        useHaversine = true;
+    } else {
+        useHaversine = false;
+    }
 }
 
 void Graph::buildAdjacencyList() {
@@ -165,4 +188,31 @@ double Graph::euclideanDistance(double lat1, double lon1, double lat2, double lo
     double lon_km = dlon * 111000.0 * cos((lat1 + lat2) / 2.0 * M_PI / 180.0);
     
     return sqrt(lat_km * lat_km + lon_km * lon_km);
+}
+
+double Graph::haversineDistance(double lat1, double lon1, double lat2, double lon2) {
+    double dLat = (lat2 - lat1) * M_PI / 180.0;
+    double dLon = (lon2 - lon1) * M_PI / 180.0;
+    
+    lat1 = lat1 * M_PI / 180.0;
+    lat2 = lat2 * M_PI / 180.0;
+    
+    double a = pow(sin(dLat / 2), 2) +
+               pow(sin(dLon / 2), 2) * cos(lat1) * cos(lat2);
+    double c = 2 * asin(sqrt(a));
+    double R = 6371000.0; // Earth radius in meters
+    
+    return R * c;
+}
+
+double Graph::calculateDistance(double lat1, double lon1, double lat2, double lon2) {
+    if (useHaversine) {
+        return haversineDistance(lat1, lon1, lat2, lon2);
+    } else {
+        return euclideanDistance(lat1, lon1, lat2, lon2);
+    }
+}
+
+double Graph::calculateDistance(const Node& a, const Node& b) {
+    return calculateDistance(a.lat, a.lon, b.lat, b.lon);
 }

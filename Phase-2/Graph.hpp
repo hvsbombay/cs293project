@@ -79,6 +79,12 @@ public:
     // Get edge weight based on mode
     double getEdgeWeight(int edge_id, const string& mode, int time_slot = 0) const;
     
+    // Distance calculations
+    static bool useHaversine;
+    static double haversineDistance(double lat1, double lon1, double lat2, double lon2);
+    static double calculateDistance(double lat1, double lon1, double lat2, double lon2);
+    static double calculateDistance(const Node& a, const Node& b);
+
     // Euclidean distance
     static double euclideanDistance(const Node& a, const Node& b);
     static double euclideanDistance(double lat1, double lon1, double lat2, double lon2);

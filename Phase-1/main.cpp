@@ -1,4 +1,4 @@
-#include "json.hpp"
+#include <json.hpp>
 #include "Graph.hpp"
 #include "ShortestPath.hpp"
 #include "KNN.hpp"
@@ -67,9 +67,9 @@ void loadGraph(const string& filename) {
     
     graph.finalize();
     
-    cout << "Loaded graph: " << graph.getNodeCount() << " nodes, " 
+    cerr << "Loaded graph: " << graph.getNodeCount() << " nodes, " 
          << graph.getEdgeCount() << " edges" << endl;
-    cout << "Initialization complete! Time: 0.0 ms" << endl;
+    cerr << "Initialization complete! Time: 0.0 ms" << endl;
 }
 
 // Process a single query with try-catch as per new specification
@@ -81,14 +81,14 @@ json process_query(const json& query) {
         
         if (query_type == "remove_edge") {
             int edge_id = query["edge_id"];
-            int id = query["id"];
+            auto id = query["id"];
             bool success = graph.removeEdge(edge_id);
             result["id"] = id;
             result["done"] = success;
         }
         else if (query_type == "modify_edge") {
             int edge_id = query["edge_id"];
-            int id = query["id"];
+            auto id = query["id"];
             Edge patch;
             bool has_patch = false;
             
@@ -117,7 +117,7 @@ json process_query(const json& query) {
             result["done"] = success;
         }
     else if (query_type == "shortest_path") {
-        int id = query["id"];
+        auto id = query["id"];
         int source = query["source"];
         int target = query["target"];
         string mode = query["mode"];
@@ -163,7 +163,7 @@ json process_query(const json& query) {
         }
     }
     else if (query_type == "knn") {
-        int id = query["id"];
+        auto id = query["id"];
         string poi = query["poi"];
         double query_lat = query["query_point"]["lat"];
         double query_lon = query["query_point"]["lon"];

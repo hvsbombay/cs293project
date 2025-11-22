@@ -1,0 +1,86 @@
+{
+  "meta": {
+    "id": "phase1_test_queries"
+  },
+  "events": [
+    {
+      "type": "shortest_path",
+      "id": 1,
+      "source": 0,
+      "target": 14,
+      "mode": "distance"
+    },
+    {
+      "type": "shortest_path",
+      "id": 2,
+      "source": 1,
+      "target": 13,
+      "mode": "time"
+    },
+    {
+      "type": "shortest_path",
+      "id": 3,
+      "source": 0,
+      "target": 14,
+      "mode": "distance",
+      "constraints": {
+        "forbidden_nodes": [
+          2,
+          3
+        ],
+        "forbidden_road_types": [
+          "local"
+        ]
+      }
+    },
+    {
+      "type": "knn",
+      "id": 4,
+      "poi": "restaurant",
+      "query_point": {
+        "lat": 19.075,
+        "lon": 72.875
+      },
+      "k": 3,
+      "metric": "euclidean"
+    },
+    {
+      "type": "knn",
+      "id": 5,
+      "poi": "hospital",
+      "query_point": {
+        "lat": 19.08,
+        "lon": 72.88
+      },
+      "k": 2,
+      "metric": "shortest_path"
+    },
+    {
+      "type": "remove_edge",
+      "id": 6,
+      "edge_id": 1001
+    },
+    {
+      "type": "shortest_path",
+      "id": 7,
+      "source": 0,
+      "target": 14,
+      "mode": "distance"
+    },
+    {
+      "type": "modify_edge",
+      "id": 8,
+      "edge_id": 1001,
+      "patch": {
+        "length": 150.0
+      }
+    },
+    {
+      "type": "shortest_path",
+      "id": 9,
+      "source": 0,
+      "target": 14,
+      "mode": "distance"
+    }
+  ]
+}

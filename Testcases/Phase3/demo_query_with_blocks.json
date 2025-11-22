@@ -1,0 +1,32 @@
+{
+  "orders": [
+    {
+      "order_id": 0,
+      "pickup": 1,
+      "dropoff": 7
+    },
+    {
+      "order_id": 1,
+      "pickup": 2,
+      "dropoff": 8
+    }
+  ],
+  "fleet": {
+    "num_delivery_guys": 2,
+    "depot_node": 0
+  },
+  "road_blocks": [
+    {
+      "edge_id": 0,
+      "start_time": 0.0,
+      "duration": 3600.0,
+      "reason": "accident"
+    },
+    {
+      "edge_id": 12,
+      "start_time": 0.0,
+      "duration": 3600.0,
+      "reason": "construction"
+    }
+  ]
+}

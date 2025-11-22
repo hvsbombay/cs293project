@@ -1,33 +1,33 @@
 #!/usr/bin/env python3
 """
-Test case generator for Phase 3: Delivery Scheduling
-Generates realistic delivery scenarios with varying complexity
-"""
-
+        "fleet": {
+            "num_delivery_guys": 1,
+            "depot_node": 0
+        }
 import json
 import random
 from typing import List, Dict, Tuple
 
-# Configuration
-ALLOWED_ROAD_TYPES = ["primary", "secondary", "tertiary", "local", "expressway"]
-ALLOWED_POIS = ["restaurant", "petrol station", "hospital", "pharmacy", "hotel", "atm"]
-
+        "fleet": {
+            "num_delivery_guys": 3,
+            "depot_node": 0
+        }
 def generate_simple_graph() -> Dict:
     """Generate a simple graph for delivery scheduling tests"""
     nodes = []
     edges = []
-    
-    # Create 20 nodes in a grid-like pattern
-    num_nodes = 20
-    for i in range(num_nodes):
+        "fleet": {
+            "num_delivery_guys": 2,
+            "depot_node": 0
+        }
         lat = 19.0 + (i // 5) * 0.01  # Grid layout
         lon = 72.8 + (i % 5) * 0.01
         
         # Add some POIs (restaurants are common pickup points)
-        pois = []
-        if random.random() < 0.4:
-            pois.append(random.choice(ALLOWED_POIS))
-        
+        "fleet": {
+            "num_delivery_guys": 4,
+            "depot_node": 0
+        }
         nodes.append({
             "id": i,
             "lat": lat,
@@ -38,10 +38,10 @@ def generate_simple_graph() -> Dict:
     # Create edges to form connected graph
     edge_id = 2000
     
-    # Grid connections (horizontal and vertical)
-    for i in range(num_nodes):
-        row = i // 5
-        col = i % 5
+        "fleet": {
+            "num_delivery_guys": 1,
+            "depot_node": 0
+        }
         
         # Horizontal edge
         if col < 4:

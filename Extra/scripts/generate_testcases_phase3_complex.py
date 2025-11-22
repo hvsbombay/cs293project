@@ -142,27 +142,27 @@ def generate_complex_queries(num_nodes: int) -> List[Dict]:
         {
             "name": "baseline",
             "orders": random_orders(5, num_nodes),
-            "fleet": {"num_delievery_guys": 2, "depot_node": 0},
+            "fleet": {"num_delivery_guys": 2, "depot_node": 0},
         },
         {
             "name": "balanced-medium",
             "orders": random_orders(20, num_nodes, start_id=100),
-            "fleet": {"num_delievery_guys": 4, "depot_node": 0},
+            "fleet": {"num_delivery_guys": 4, "depot_node": 0},
         },
         {
             "name": "load-heavy",
             "orders": random_orders(35, num_nodes, start_id=500),
-            "fleet": {"num_delievery_guys": 3, "depot_node": 0},
+            "fleet": {"num_delivery_guys": 3, "depot_node": 0},
         },
         {
             "name": "driver-limited",
             "orders": random_orders(40, num_nodes, start_id=1000),
-            "fleet": {"num_delievery_guys": 2, "depot_node": 0},
+            "fleet": {"num_delivery_guys": 2, "depot_node": 0},
         },
         {
             "name": "high-fleet",
             "orders": random_orders(30, num_nodes, start_id=2000),
-            "fleet": {"num_delievery_guys": 6, "depot_node": 0},
+            "fleet": {"num_delivery_guys": 6, "depot_node": 0},
         },
     ]
 
@@ -188,7 +188,7 @@ def main() -> None:
     for idx, scenario in enumerate(queries, start=1):
         print(
             f"  {idx}. {scenario['name']}: {len(scenario['orders'])} orders, "
-            f"{scenario['fleet']['num_delievery_guys']} driver(s)"
+            f"{scenario['fleet']['num_delivery_guys']} driver(s)"
         )
 
     print("\n✨ Complex Phase 3 testcases generated successfully!")

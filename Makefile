@@ -1,6 +1,6 @@
 # Compiler and flags
 CXX = g++
-CXXFLAGS = -std=c++17 -O2 -Wall -Wextra -I.
+CXXFLAGS = -std=c++17 -O2 -Wall -Wextra -I. -IInclude
 LDFLAGS = 
 
 # Directories

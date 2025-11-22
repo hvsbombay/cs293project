@@ -38,8 +38,12 @@ public:
     vector<PathInfo> findKShortestPaths(int source, int target, int k, const string& mode);
     
     // Heuristic k shortest paths with diversity
+    // overlap_threshold: percentage (0-100) above which two paths count as overlapping
+    // count_self_in_overlap_penalty: if true, a candidate path is also counted against itself
+    // when computing the overlap penalty (default: false -> current behavior)
     vector<PathInfo> findKShortestPathsHeuristic(int source, int target, int k,
-                                                 double overlap_threshold);
+                                                 double overlap_threshold,
+                                                 bool count_self_in_overlap_penalty = false);
 };
 
 #endif // K_SHORTEST_PATHS_HPP

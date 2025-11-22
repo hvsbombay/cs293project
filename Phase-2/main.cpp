@@ -1,4 +1,4 @@
-#include "json.hpp"
+#include <json.hpp>
 #include "Graph.hpp"
 #include "KShortestPaths.hpp"
 #include "ApproxShortestPath.hpp"
@@ -13,6 +13,10 @@ using namespace std;
 // Global graph instance
 Graph graph;
 ApproxShortestPath* approx_sp = nullptr;
+// Global toggle to control whether KShortestPaths heuristic counts the candidate itself
+// in the overlap penalty. This can be set from the queries JSON `meta` section
+// using the key `ksp_count_self_in_overlap_penalty` (boolean).
+bool g_count_self_in_overlap_penalty = false;
 
 // Load graph from JSON
 void loadGraph(const string& filename) {
@@ -62,17 +66,17 @@ void loadGraph(const string& filename) {
     
     graph.finalize();
     
-    cout << "Loaded graph: " << graph.getNodeCount() << " nodes, " 
+    cerr << "Loaded graph: " << graph.getNodeCount() << " nodes, " 
          << graph.getEdgeCount() << " edges" << endl;
     
     // Initialize approximate shortest path structures
     approx_sp = new ApproxShortestPath(graph);
-    cout << "Initializing landmarks for approximate shortest paths..." << endl;
+    cerr << "Initializing landmarks for approximate shortest paths..." << endl;
     auto start_init = chrono::high_resolution_clock::now();
     approx_sp->initialize();
     auto end_init = chrono::high_resolution_clock::now();
     double init_duration = chrono::duration<double, milli>(end_init - start_init).count();
-    cout << "Initialization complete! Time: " << init_duration << " ms" << endl;
+    cerr << "Initialization complete! Time: " << init_duration << " ms" << endl;
 }
 
 // Process a single query (Phase 2 implementation) with try-catch
@@ -82,8 +86,45 @@ json process_query(const json& query) {
     try {
         string query_type = query["type"];
         
-        if (query_type == "k_shortest_paths") {
-            int id = query["id"];
+        if (query_type == "remove_edge") {
+            int edge_id = query["edge_id"];
+            auto id = query["id"];
+            bool success = graph.removeEdge(edge_id);
+            result["id"] = id;
+            result["done"] = success;
+        }
+        else if (query_type == "modify_edge") {
+            int edge_id = query["edge_id"];
+            auto id = query["id"];
+            Edge patch;
+            bool has_patch = false;
+            
+            if (query.contains("patch") && !query["patch"].empty()) {
+                has_patch = true;
+                const auto& patch_json = query["patch"];
+                
+                if (patch_json.contains("length")) {
+                    patch.length = patch_json["length"];
+                }
+                if (patch_json.contains("average_time")) {
+                    patch.average_time = patch_json["average_time"];
+                }
+                if (patch_json.contains("speed_profile")) {
+                    for (const auto& speed : patch_json["speed_profile"]) {
+                        patch.speed_profile.push_back(speed);
+                    }
+                }
+                if (patch_json.contains("road_type")) {
+                    patch.road_type = patch_json["road_type"];
+                }
+            }
+            
+            bool success = graph.modifyEdge(edge_id, patch, has_patch);
+            result["id"] = id;
+            result["done"] = success;
+        }
+        else if (query_type == "k_shortest_paths") {
+            auto id = query["id"];
             int source = query["source"];
             int target = query["target"];
             int k = query["k"];
@@ -105,14 +146,14 @@ json process_query(const json& query) {
             result["paths"] = paths_json;
         }
         else if (query_type == "k_shortest_paths_heuristic") {
-            int id = query["id"];
+            auto id = query["id"];
             int source = query["source"];
             int target = query["target"];
             int k = query["k"];
             double overlap_threshold = query["overlap_threshold"]; // percentage
             
             KShortestPaths ksp(graph);
-            vector<PathInfo> paths = ksp.findKShortestPathsHeuristic(source, target, k, overlap_threshold);
+            vector<PathInfo> paths = ksp.findKShortestPathsHeuristic(source, target, k, overlap_threshold, g_count_self_in_overlap_penalty);
             
             result["id"] = id;
             json paths_json = json::array();
@@ -127,7 +168,7 @@ json process_query(const json& query) {
             result["paths"] = paths_json;
         }
         else if (query_type == "approx_shortest_path") {
-            int id = query["id"];
+            auto id = query["id"];
             double time_budget_ms = query["time_budget_ms"];
             double acceptable_error_pct = query["acceptable_error_pct"];
             
@@ -217,6 +258,14 @@ int main(int argc, char* argv[]) {
     
     if (queries_json.contains("meta")) {
         meta = queries_json["meta"];
+        // Read optional KSP heuristic toggle from meta
+        if (meta.contains("ksp_count_self_in_overlap_penalty")) {
+            try {
+                g_count_self_in_overlap_penalty = meta["ksp_count_self_in_overlap_penalty"].get<bool>();
+            } catch (...) {
+                // Ignore parse errors and keep default
+            }
+        }
     }
     
     if (queries_json.contains("events")) {

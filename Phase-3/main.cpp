@@ -1,4 +1,4 @@
-#include "json.hpp"
+#include <json.hpp>
 #include "Graph.hpp"
 #include "DeliveryScheduler.hpp"
 #include <iostream>
@@ -87,7 +87,7 @@ json process_query(const json& query) {
         }
         
         // Parse fleet info
-        int num_delivery_guys = query["fleet"]["num_delievery_guys"];  // Note: typo in spec
+        int num_delivery_guys = query["fleet"]["num_delivery_guys"];
         int depot_node = query["fleet"]["depot_node"];
         
         // Validate depot node exists

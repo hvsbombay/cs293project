@@ -1,0 +1,1791 @@
+{
+  "meta": {
+    "id": "phase3_delivery_graph_complex",
+    "nodes": 64,
+    "description": "Complex graph for delivery scheduling validation"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "lat": 19.000139,
+      "lon": 72.799525,
+      "pois": [
+        "petrol station",
+        "restaurant"
+      ]
+    },
+    {
+      "id": 1,
+      "lat": 19.000005,
+      "lon": 72.803527,
+      "pois": [
+        "atm"
+      ]
+    },
+    {
+      "id": 2,
+      "lat": 18.999778,
+      "lon": 72.807715,
+      "pois": [
+        "pharmacy"
+      ]
+    },
+    {
+      "id": 3,
+      "lat": 18.999579,
+      "lon": 72.811793,
+      "pois": []
+    },
+    {
+      "id": 4,
+      "lat": 19.000366,
+      "lon": 72.81588,
+      "pois": [
+        "hospital"
+      ]
+    },
+    {
+      "id": 5,
+      "lat": 18.999962,
+      "lon": 72.81977,
+      "pois": []
+    },
+    {
+      "id": 6,
+      "lat": 18.999566,
+      "lon": 72.824413,
+      "pois": []
+    },
+    {
+      "id": 7,
+      "lat": 18.999928,
+      "lon": 72.828084,
+      "pois": [
+        "petrol station"
+      ]
+    },
+    {
+      "id": 8,
+      "lat": 19.004127,
+      "lon": 72.800292,
+      "pois": [
+        "restaurant"
+      ]
+    },
+    {
+      "id": 9,
+      "lat": 19.004251,
+      "lon": 72.804269,
+      "pois": [
+        "hospital"
+      ]
+    },
+    {
+      "id": 10,
+      "lat": 19.004342,
+      "lon": 72.808008,
+      "pois": [
+        "hospital"
+      ]
+    },
+    {
+      "id": 11,
+      "lat": 19.004379,
+      "lon": 72.812332,
+      "pois": [
+        "restaurant"
+      ]
+    },
+    {
+      "id": 12,
+      "lat": 19.00416,
+      "lon": 72.816447,
+      "pois": [
+        "hotel"
+      ]
+    },
+    {
+      "id": 13,
+      "lat": 19.0044,
+      "lon": 72.819951,
+      "pois": [
+        "restaurant"
+      ]
+    },
+    {
+      "id": 14,
+      "lat": 19.004405,
+      "lon": 72.82436,
+      "pois": [
+        "petrol station"
+      ]
+    },
+    {
+      "id": 15,
+      "lat": 19.00369,
+      "lon": 72.827597,
+      "pois": [
+        "pharmacy"
+      ]
+    },
+    {
+      "id": 16,
+      "lat": 19.007903,
+      "lon": 72.799839,
+      "pois": []
+    },
+    {
+      "id": 17,
+      "lat": 19.008308,
+      "lon": 72.804356,
+      "pois": [
+        "atm"
+      ]
+    },
+    {
+      "id": 18,
+      "lat": 19.007665,
+      "lon": 72.807502,
+      "pois": [
+        "pharmacy"
+      ]
+    },
+    {
+      "id": 19,
+      "lat": 19.008236,
+      "lon": 72.811561,
+      "pois": [
+        "restaurant"
+      ]
+    },
+    {
+      "id": 20,
+      "lat": 19.008095,
+      "lon": 72.816175,
+      "pois": [
+        "restaurant"
+      ]
+    },
+    {
+      "id": 21,
+      "lat": 19.007704,
+      "lon": 72.820216,
+      "pois": [
+        "pharmacy",
+        "atm"
+      ]
+    },
+    {
+      "id": 22,
+      "lat": 19.008038,
+      "lon": 72.824006,
+      "pois": [
+        "hospital"
+      ]
+    },
+    {
+      "id": 23,
+      "lat": 19.007799,
+      "lon": 72.828163,
+      "pois": [
+        "restaurant"
+      ]
+    },
+    {
+      "id": 24,
+      "lat": 19.011782,
+      "lon": 72.799711,
+      "pois": [
+        "atm"
+      ]
+    },
+    {
+      "id": 25,
+      "lat": 19.011834,
+      "lon": 72.803631,
+      "pois": []
+    },
+    {
+      "id": 26,
+      "lat": 19.011536,
+      "lon": 72.807869,
+      "pois": []
+    },
+    {
+      "id": 27,
+      "lat": 19.01228,
+      "lon": 72.812384,
+      "pois": [
+        "hotel"
+      ]
+    },
+    {
+      "id": 28,
+      "lat": 19.012302,
+      "lon": 72.816364,
+      "pois": []
+    },
+    {
+      "id": 29,
+      "lat": 19.011805,
+      "lon": 72.820295,
+      "pois": [
+        "restaurant"
+      ]
+    },
+    {
+      "id": 30,
+      "lat": 19.011615,
+      "lon": 72.82447,
+      "pois": [
+        "hospital",
+        "hotel"
+      ]
+    },
+    {
+      "id": 31,
+      "lat": 19.01169,
+      "lon": 72.827544,
+      "pois": [
+        "hotel"
+      ]
+    },
+    {
+      "id": 32,
+      "lat": 19.015931,
+      "lon": 72.800449,
+      "pois": []
+    },
+    {
+      "id": 33,
+      "lat": 19.016054,
+      "lon": 72.803692,
+      "pois": []
+    },
+    {
+      "id": 34,
+      "lat": 19.01571,
+      "lon": 72.808286,
+      "pois": []
+    },
+    {
+      "id": 35,
+      "lat": 19.015784,
+      "lon": 72.812164,
+      "pois": [
+        "petrol station"
+      ]
+    },
+    {
+      "id": 36,
+      "lat": 19.01635,
+      "lon": 72.815573,
+      "pois": [
+        "atm"
+      ]
+    },
+    {
+      "id": 37,
+      "lat": 19.015719,
+      "lon": 72.820304,
+      "pois": []
+    },
+    {
+      "id": 38,
+      "lat": 19.016113,
+      "lon": 72.824219,
+      "pois": []
+    },
+    {
+      "id": 39,
+      "lat": 19.015985,
+      "lon": 72.827739,
+      "pois": [
+        "atm"
+      ]
+    },
+    {
+      "id": 40,
+      "lat": 19.019651,
+      "lon": 72.799883,
+      "pois": [
+        "petrol station",
+        "pharmacy"
+      ]
+    },
+    {
+      "id": 41,
+      "lat": 19.01988,
+      "lon": 72.803506,
+      "pois": [
+        "pharmacy"
+      ]
+    },
+    {
+      "id": 42,
+      "lat": 19.019773,
+      "lon": 72.807986,
+      "pois": [
+        "atm"
+      ]
+    },
+    {
+      "id": 43,
+      "lat": 19.020064,
+      "lon": 72.811527,
+      "pois": [
+        "pharmacy"
+      ]
+    },
+    {
+      "id": 44,
+      "lat": 19.020252,
+      "lon": 72.816332,
+      "pois": [
+        "restaurant"
+      ]
+    },
+    {
+      "id": 45,
+      "lat": 19.02045,
+      "lon": 72.819699,
+      "pois": [
+        "petrol station"
+      ]
+    },
+    {
+      "id": 46,
+      "lat": 19.020107,
+      "lon": 72.824248,
+      "pois": [
+        "petrol station"
+      ]
+    },
+    {
+      "id": 47,
+      "lat": 19.019576,
+      "lon": 72.828191,
+      "pois": [
+        "hospital"
+      ]
+    },
+    {
+      "id": 48,
+      "lat": 19.024283,
+      "lon": 72.799847,
+      "pois": [
+        "hospital",
+        "atm"
+      ]
+    },
+    {
+      "id": 49,
+      "lat": 19.023935,
+      "lon": 72.804234,
+      "pois": []
+    },
+    {
+      "id": 50,
+      "lat": 19.024352,
+      "lon": 72.808331,
+      "pois": [
+        "pharmacy"
+      ]
+    },
+    {
+      "id": 51,
+      "lat": 19.023712,
+      "lon": 72.812298,
+      "pois": [
+        "hotel"
+      ]
+    },
+    {
+      "id": 52,
+      "lat": 19.024146,
+      "lon": 72.815991,
+      "pois": [
+        "petrol station"
+      ]
+    },
+    {
+      "id": 53,
+      "lat": 19.024497,
+      "lon": 72.82005,
+      "pois": [
+        "pharmacy"
+      ]
+    },
+    {
+      "id": 54,
+      "lat": 19.023716,
+      "lon": 72.823984,
+      "pois": []
+    },
+    {
+      "id": 55,
+      "lat": 19.024208,
+      "lon": 72.827627,
+      "pois": [
+        "restaurant"
+      ]
+    },
+    {
+      "id": 56,
+      "lat": 19.028373,
+      "lon": 72.800074,
+      "pois": [
+        "pharmacy"
+      ]
+    },
+    {
+      "id": 57,
+      "lat": 19.028322,
+      "lon": 72.803901,
+      "pois": [
+        "atm"
+      ]
+    },
+    {
+      "id": 58,
+      "lat": 19.028494,
+      "lon": 72.807618,
+      "pois": []
+    },
+    {
+      "id": 59,
+      "lat": 19.027951,
+      "lon": 72.811943,
+      "pois": []
+    },
+    {
+      "id": 60,
+      "lat": 19.028448,
+      "lon": 72.815708,
+      "pois": [
+        "atm",
+        "petrol station"
+      ]
+    },
+    {
+      "id": 61,
+      "lat": 19.027951,
+      "lon": 72.820094,
+      "pois": [
+        "petrol station"
+      ]
+    },
+    {
+      "id": 62,
+      "lat": 19.028424,
+      "lon": 72.824288,
+      "pois": []
+    },
+    {
+      "id": 63,
+      "lat": 19.028148,
+      "lon": 72.828408,
+      "pois": [
+        "petrol station"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": 3000,
+      "u": 0,
+      "v": 1,
+      "length": 1209.03,
+      "average_time": 71.45,
+      "oneway": false,
+      "road_type": "expressway"
+    },
+    {
+      "id": 3001,
+      "u": 0,
+      "v": 8,
+      "length": 879.73,
+      "average_time": 121.04,
+      "oneway": false,
+      "road_type": "secondary"
+    },
+    {
+      "id": 3002,
+      "u": 1,
+      "v": 2,
+      "length": 977.57,
+      "average_time": 78.25,
+      "oneway": false,
+      "road_type": "primary"
+    },
+    {
+      "id": 3003,
+      "u": 1,
+      "v": 9,
+      "length": 1182.93,
+      "average_time": 140.21,
+      "oneway": true,
+      "road_type": "tertiary"
+    },
+    {
+      "id": 3004,
+      "u": 2,
+      "v": 3,
+      "length": 687.04,
+      "average_time": 41.7,
+      "oneway": true,
+      "road_type": "tertiary"
+    },
+    {
+      "id": 3005,
+      "u": 2,
+      "v": 10,
+      "length": 1226.42,
+      "average_time": 90.39,
+      "oneway": false,
+      "road_type": "local"
+    },
+    {
+      "id": 3006,
+      "u": 3,
+      "v": 4,
+      "length": 925.47,
+      "average_time": 93.27,
+      "oneway": false,
+      "road_type": "primary"
+    },
+    {
+      "id": 3007,
+      "u": 3,
+      "v": 11,
+      "length": 1095.14,
+      "average_time": 78.46,
+      "oneway": false,
+      "road_type": "secondary"
+    },
+    {
+      "id": 3008,
+      "u": 4,
+      "v": 5,
+      "length": 919.74,
+      "average_time": 62.56,
+      "oneway": true,
+      "road_type": "primary"
+    },
+    {
+      "id": 3009,
+      "u": 4,
+      "v": 12,
+      "length": 1048.22,
+      "average_time": 122.74,
+      "oneway": false,
+      "road_type": "secondary"
+    },
+    {
+      "id": 3010,
+      "u": 5,
+      "v": 6,
+      "length": 797.65,
+      "average_time": 70.95,
+      "oneway": false,
+      "road_type": "secondary"
+    },
+    {
+      "id": 3011,
+      "u": 5,
+      "v": 13,
+      "length": 1239.62,
+      "average_time": 87.02,
+      "oneway": true,
+      "road_type": "tertiary"
+    },
+    {
+      "id": 3012,
+      "u": 6,
+      "v": 7,
+      "length": 791.36,
+      "average_time": 60.91,
+      "oneway": true,
+      "road_type": "local"
+    },
+    {
+      "id": 3013,
+      "u": 6,
+      "v": 14,
+      "length": 628.58,
+      "average_time": 76.13,
+      "oneway": true,
+      "road_type": "expressway"
+    },
+    {
+      "id": 3014,
+      "u": 7,
+      "v": 15,
+      "length": 581.82,
+      "average_time": 78.37,
+      "oneway": false,
+      "road_type": "secondary"
+    },
+    {
+      "id": 3015,
+      "u": 8,
+      "v": 9,
+      "length": 1136.3,
+      "average_time": 89.61,
+      "oneway": false,
+      "road_type": "expressway"
+    },
+    {
+      "id": 3016,
+      "u": 8,
+      "v": 16,
+      "length": 1274.7,
+      "average_time": 179.45,
+      "oneway": false,
+      "road_type": "expressway"
+    },
+    {
+      "id": 3017,
+      "u": 9,
+      "v": 10,
+      "length": 1008.35,
+      "average_time": 57.49,
+      "oneway": true,
+      "road_type": "tertiary"
+    },
+    {
+      "id": 3018,
+      "u": 9,
+      "v": 17,
+      "length": 1374.7,
+      "average_time": 99.2,
+      "oneway": false,
+      "road_type": "tertiary"
+    },
+    {
+      "id": 3019,
+      "u": 10,
+      "v": 11,
+      "length": 1085.44,
+      "average_time": 68.76,
+      "oneway": true,
+      "road_type": "primary"
+    },
+    {
+      "id": 3020,
+      "u": 10,
+      "v": 18,
+      "length": 1039.05,
+      "average_time": 91.17,
+      "oneway": false,
+      "road_type": "tertiary"
+    },
+    {
+      "id": 3021,
+      "u": 11,
+      "v": 12,
+      "length": 1110.62,
+      "average_time": 126.39,
+      "oneway": true,
+      "road_type": "local"
+    },
+    {
+      "id": 3022,
+      "u": 11,
+      "v": 19,
+      "length": 1234.42,
+      "average_time": 78.12,
+      "oneway": false,
+      "road_type": "secondary"
+    },
+    {
+      "id": 3023,
+      "u": 12,
+      "v": 13,
+      "length": 980.82,
+      "average_time": 96.94,
+      "oneway": true,
+      "road_type": "secondary"
+    },
+    {
+      "id": 3024,
+      "u": 12,
+      "v": 20,
+      "length": 1141.65,
+      "average_time": 107.8,
+      "oneway": true,
+      "road_type": "local"
+    },
+    {
+      "id": 3025,
+      "u": 13,
+      "v": 14,
+      "length": 1129.48,
+      "average_time": 109.65,
+      "oneway": false,
+      "road_type": "primary"
+    },
+    {
+      "id": 3026,
+      "u": 13,
+      "v": 21,
+      "length": 563.89,
+      "average_time": 44.47,
+      "oneway": false,
+      "road_type": "primary"
+    },
+    {
+      "id": 3027,
+      "u": 14,
+      "v": 15,
+      "length": 1036.87,
+      "average_time": 77.42,
+      "oneway": true,
+      "road_type": "expressway"
+    },
+    {
+      "id": 3028,
+      "u": 14,
+      "v": 22,
+      "length": 1018.59,
+      "average_time": 110.87,
+      "oneway": true,
+      "road_type": "local"
+    },
+    {
+      "id": 3029,
+      "u": 15,
+      "v": 23,
+      "length": 1277.45,
+      "average_time": 170.61,
+      "oneway": false,
+      "road_type": "primary"
+    },
+    {
+      "id": 3030,
+      "u": 16,
+      "v": 17,
+      "length": 771.19,
+      "average_time": 61.76,
+      "oneway": false,
+      "road_type": "secondary"
+    },
+    {
+      "id": 3031,
+      "u": 16,
+      "v": 24,
+      "length": 750.69,
+      "average_time": 81.17,
+      "oneway": false,
+      "road_type": "local"
+    },
+    {
+      "id": 3032,
+      "u": 17,
+      "v": 18,
+      "length": 1352.42,
+      "average_time": 76.45,
+      "oneway": false,
+      "road_type": "secondary"
+    },
+    {
+      "id": 3033,
+      "u": 17,
+      "v": 25,
+      "length": 865.77,
+      "average_time": 76.4,
+      "oneway": true,
+      "road_type": "primary"
+    },
+    {
+      "id": 3034,
+      "u": 18,
+      "v": 19,
+      "length": 1226.93,
+      "average_time": 80.17,
+      "oneway": true,
+      "road_type": "local"
+    },
+    {
+      "id": 3035,
+      "u": 18,
+      "v": 26,
+      "length": 639.32,
+      "average_time": 66.11,
+      "oneway": false,
+      "road_type": "expressway"
+    },
+    {
+      "id": 3036,
+      "u": 19,
+      "v": 20,
+      "length": 1052.57,
+      "average_time": 63.69,
+      "oneway": false,
+      "road_type": "primary"
+    },
+    {
+      "id": 3037,
+      "u": 19,
+      "v": 27,
+      "length": 1364.7,
+      "average_time": 176.75,
+      "oneway": false,
+      "road_type": "primary"
+    },
+    {
+      "id": 3038,
+      "u": 20,
+      "v": 21,
+      "length": 1112.71,
+      "average_time": 80.69,
+      "oneway": false,
+      "road_type": "expressway"
+    },
+    {
+      "id": 3039,
+      "u": 20,
+      "v": 28,
+      "length": 573.79,
+      "average_time": 44.42,
+      "oneway": true,
+      "road_type": "tertiary"
+    },
+    {
+      "id": 3040,
+      "u": 21,
+      "v": 22,
+      "length": 870.0,
+      "average_time": 77.94,
+      "oneway": false,
+      "road_type": "primary"
+    },
+    {
+      "id": 3041,
+      "u": 21,
+      "v": 29,
+      "length": 912.46,
+      "average_time": 57.08,
+      "oneway": false,
+      "road_type": "primary"
+    },
+    {
+      "id": 3042,
+      "u": 22,
+      "v": 23,
+      "length": 1391.34,
+      "average_time": 118.97,
+      "oneway": false,
+      "road_type": "local"
+    },
+    {
+      "id": 3043,
+      "u": 22,
+      "v": 30,
+      "length": 1250.37,
+      "average_time": 93.79,
+      "oneway": false,
+      "road_type": "expressway"
+    },
+    {
+      "id": 3044,
+      "u": 23,
+      "v": 31,
+      "length": 1300.74,
+      "average_time": 95.07,
+      "oneway": false,
+      "road_type": "tertiary"
+    },
+    {
+      "id": 3045,
+      "u": 24,
+      "v": 25,
+      "length": 837.59,
+      "average_time": 65.0,
+      "oneway": false,
+      "road_type": "primary"
+    },
+    {
+      "id": 3046,
+      "u": 24,
+      "v": 32,
+      "length": 1070.86,
+      "average_time": 74.04,
+      "oneway": false,
+      "road_type": "primary"
+    },
+    {
+      "id": 3047,
+      "u": 25,
+      "v": 26,
+      "length": 997.65,
+      "average_time": 66.26,
+      "oneway": true,
+      "road_type": "primary"
+    },
+    {
+      "id": 3048,
+      "u": 25,
+      "v": 33,
+      "length": 600.69,
+      "average_time": 38.74,
+      "oneway": false,
+      "road_type": "expressway"
+    },
+    {
+      "id": 3049,
+      "u": 26,
+      "v": 27,
+      "length": 637.65,
+      "average_time": 54.75,
+      "oneway": false,
+      "road_type": "tertiary"
+    },
+    {
+      "id": 3050,
+      "u": 26,
+      "v": 34,
+      "length": 689.07,
+      "average_time": 74.53,
+      "oneway": false,
+      "road_type": "tertiary"
+    },
+    {
+      "id": 3051,
+      "u": 27,
+      "v": 28,
+      "length": 1433.19,
+      "average_time": 138.24,
+      "oneway": false,
+      "road_type": "secondary"
+    },
+    {
+      "id": 3052,
+      "u": 27,
+      "v": 35,
+      "length": 1293.27,
+      "average_time": 179.05,
+      "oneway": true,
+      "road_type": "local"
+    },
+    {
+      "id": 3053,
+      "u": 28,
+      "v": 29,
+      "length": 1308.64,
+      "average_time": 144.11,
+      "oneway": false,
+      "road_type": "local"
+    },
+    {
+      "id": 3054,
+      "u": 28,
+      "v": 36,
+      "length": 700.19,
+      "average_time": 48.8,
+      "oneway": true,
+      "road_type": "tertiary"
+    },
+    {
+      "id": 3055,
+      "u": 29,
+      "v": 30,
+      "length": 958.62,
+      "average_time": 88.88,
+      "oneway": false,
+      "road_type": "tertiary"
+    },
+    {
+      "id": 3056,
+      "u": 29,
+      "v": 37,
+      "length": 816.03,
+      "average_time": 70.44,
+      "oneway": true,
+      "road_type": "primary"
+    },
+    {
+      "id": 3057,
+      "u": 30,
+      "v": 31,
+      "length": 991.11,
+      "average_time": 64.84,
+      "oneway": false,
+      "road_type": "local"
+    },
+    {
+      "id": 3058,
+      "u": 30,
+      "v": 38,
+      "length": 1045.59,
+      "average_time": 90.12,
+      "oneway": true,
+      "road_type": "expressway"
+    },
+    {
+      "id": 3059,
+      "u": 31,
+      "v": 39,
+      "length": 984.61,
+      "average_time": 73.07,
+      "oneway": false,
+      "road_type": "tertiary"
+    },
+    {
+      "id": 3060,
+      "u": 32,
+      "v": 33,
+      "length": 1197.05,
+      "average_time": 129.46,
+      "oneway": false,
+      "road_type": "expressway"
+    },
+    {
+      "id": 3061,
+      "u": 32,
+      "v": 40,
+      "length": 778.36,
+      "average_time": 72.91,
+      "oneway": true,
+      "road_type": "tertiary"
+    },
+    {
+      "id": 3062,
+      "u": 33,
+      "v": 34,
+      "length": 1273.32,
+      "average_time": 130.73,
+      "oneway": true,
+      "road_type": "tertiary"
+    },
+    {
+      "id": 3063,
+      "u": 33,
+      "v": 41,
+      "length": 865.47,
+      "average_time": 59.67,
+      "oneway": true,
+      "road_type": "tertiary"
+    },
+    {
+      "id": 3064,
+      "u": 34,
+      "v": 35,
+      "length": 997.61,
+      "average_time": 67.61,
+      "oneway": true,
+      "road_type": "local"
+    },
+    {
+      "id": 3065,
+      "u": 34,
+      "v": 42,
+      "length": 1214.36,
+      "average_time": 77.65,
+      "oneway": false,
+      "road_type": "primary"
+    },
+    {
+      "id": 3066,
+      "u": 35,
+      "v": 36,
+      "length": 1205.52,
+      "average_time": 117.65,
+      "oneway": false,
+      "road_type": "secondary"
+    },
+    {
+      "id": 3067,
+      "u": 35,
+      "v": 43,
+      "length": 521.98,
+      "average_time": 56.72,
+      "oneway": true,
+      "road_type": "expressway"
+    },
+    {
+      "id": 3068,
+      "u": 36,
+      "v": 37,
+      "length": 1246.51,
+      "average_time": 105.28,
+      "oneway": false,
+      "road_type": "secondary"
+    },
+    {
+      "id": 3069,
+      "u": 36,
+      "v": 44,
+      "length": 632.81,
+      "average_time": 47.98,
+      "oneway": false,
+      "road_type": "local"
+    },
+    {
+      "id": 3070,
+      "u": 37,
+      "v": 38,
+      "length": 1101.67,
+      "average_time": 64.14,
+      "oneway": false,
+      "road_type": "local"
+    },
+    {
+      "id": 3071,
+      "u": 37,
+      "v": 45,
+      "length": 620.01,
+      "average_time": 55.45,
+      "oneway": true,
+      "road_type": "local"
+    },
+    {
+      "id": 3072,
+      "u": 38,
+      "v": 39,
+      "length": 1093.08,
+      "average_time": 64.4,
+      "oneway": true,
+      "road_type": "local"
+    },
+    {
+      "id": 3073,
+      "u": 38,
+      "v": 46,
+      "length": 905.06,
+      "average_time": 65.75,
+      "oneway": true,
+      "road_type": "expressway"
+    },
+    {
+      "id": 3074,
+      "u": 39,
+      "v": 47,
+      "length": 744.54,
+      "average_time": 75.38,
+      "oneway": false,
+      "road_type": "secondary"
+    },
+    {
+      "id": 3075,
+      "u": 40,
+      "v": 41,
+      "length": 897.79,
+      "average_time": 70.92,
+      "oneway": false,
+      "road_type": "secondary"
+    },
+    {
+      "id": 3076,
+      "u": 40,
+      "v": 48,
+      "length": 1249.6,
+      "average_time": 118.95,
+      "oneway": false,
+      "road_type": "expressway"
+    },
+    {
+      "id": 3077,
+      "u": 41,
+      "v": 42,
+      "length": 1458.09,
+      "average_time": 119.61,
+      "oneway": true,
+      "road_type": "expressway"
+    },
+    {
+      "id": 3078,
+      "u": 41,
+      "v": 49,
+      "length": 1219.88,
+      "average_time": 80.89,
+      "oneway": true,
+      "road_type": "secondary"
+    },
+    {
+      "id": 3079,
+      "u": 42,
+      "v": 43,
+      "length": 963.89,
+      "average_time": 99.88,
+      "oneway": false,
+      "road_type": "secondary"
+    },
+    {
+      "id": 3080,
+      "u": 42,
+      "v": 50,
+      "length": 1382.65,
+      "average_time": 117.1,
+      "oneway": true,
+      "road_type": "expressway"
+    },
+    {
+      "id": 3081,
+      "u": 43,
+      "v": 44,
+      "length": 763.56,
+      "average_time": 72.02,
+      "oneway": false,
+      "road_type": "secondary"
+    },
+    {
+      "id": 3082,
+      "u": 43,
+      "v": 51,
+      "length": 909.23,
+      "average_time": 90.58,
+      "oneway": true,
+      "road_type": "tertiary"
+    },
+    {
+      "id": 3083,
+      "u": 44,
+      "v": 45,
+      "length": 1274.12,
+      "average_time": 149.53,
+      "oneway": false,
+      "road_type": "secondary"
+    },
+    {
+      "id": 3084,
+      "u": 44,
+      "v": 52,
+      "length": 1085.13,
+      "average_time": 77.34,
+      "oneway": false,
+      "road_type": "primary"
+    },
+    {
+      "id": 3085,
+      "u": 45,
+      "v": 46,
+      "length": 1026.2,
+      "average_time": 112.23,
+      "oneway": false,
+      "road_type": "local"
+    },
+    {
+      "id": 3086,
+      "u": 45,
+      "v": 53,
+      "length": 1129.52,
+      "average_time": 81.25,
+      "oneway": false,
+      "road_type": "expressway"
+    },
+    {
+      "id": 3087,
+      "u": 46,
+      "v": 47,
+      "length": 697.29,
+      "average_time": 84.45,
+      "oneway": false,
+      "road_type": "expressway"
+    },
+    {
+      "id": 3088,
+      "u": 46,
+      "v": 54,
+      "length": 1109.61,
+      "average_time": 71.02,
+      "oneway": true,
+      "road_type": "secondary"
+    },
+    {
+      "id": 3089,
+      "u": 47,
+      "v": 55,
+      "length": 1265.26,
+      "average_time": 102.01,
+      "oneway": false,
+      "road_type": "expressway"
+    },
+    {
+      "id": 3090,
+      "u": 48,
+      "v": 49,
+      "length": 907.11,
+      "average_time": 54.99,
+      "oneway": false,
+      "road_type": "primary"
+    },
+    {
+      "id": 3091,
+      "u": 48,
+      "v": 56,
+      "length": 890.17,
+      "average_time": 86.76,
+      "oneway": true,
+      "road_type": "secondary"
+    },
+    {
+      "id": 3092,
+      "u": 49,
+      "v": 50,
+      "length": 1327.38,
+      "average_time": 99.19,
+      "oneway": false,
+      "road_type": "local"
+    },
+    {
+      "id": 3093,
+      "u": 49,
+      "v": 57,
+      "length": 892.02,
+      "average_time": 65.69,
+      "oneway": true,
+      "road_type": "tertiary"
+    },
+    {
+      "id": 3094,
+      "u": 50,
+      "v": 51,
+      "length": 1018.24,
+      "average_time": 72.2,
+      "oneway": false,
+      "road_type": "tertiary"
+    },
+    {
+      "id": 3095,
+      "u": 50,
+      "v": 58,
+      "length": 525.83,
+      "average_time": 35.87,
+      "oneway": false,
+      "road_type": "local"
+    },
+    {
+      "id": 3096,
+      "u": 51,
+      "v": 52,
+      "length": 848.64,
+      "average_time": 104.75,
+      "oneway": false,
+      "road_type": "primary"
+    },
+    {
+      "id": 3097,
+      "u": 51,
+      "v": 59,
+      "length": 717.22,
+      "average_time": 67.3,
+      "oneway": false,
+      "road_type": "local"
+    },
+    {
+      "id": 3098,
+      "u": 52,
+      "v": 53,
+      "length": 963.96,
+      "average_time": 92.39,
+      "oneway": true,
+      "road_type": "expressway"
+    },
+    {
+      "id": 3099,
+      "u": 52,
+      "v": 60,
+      "length": 832.12,
+      "average_time": 69.45,
+      "oneway": true,
+      "road_type": "local"
+    },
+    {
+      "id": 3100,
+      "u": 53,
+      "v": 54,
+      "length": 826.26,
+      "average_time": 89.75,
+      "oneway": false,
+      "road_type": "tertiary"
+    },
+    {
+      "id": 3101,
+      "u": 53,
+      "v": 61,
+      "length": 607.6,
+      "average_time": 51.39,
+      "oneway": false,
+      "road_type": "secondary"
+    },
+    {
+      "id": 3102,
+      "u": 54,
+      "v": 55,
+      "length": 1072.17,
+      "average_time": 99.0,
+      "oneway": false,
+      "road_type": "secondary"
+    },
+    {
+      "id": 3103,
+      "u": 54,
+      "v": 62,
+      "length": 766.62,
+      "average_time": 74.81,
+      "oneway": true,
+      "road_type": "primary"
+    },
+    {
+      "id": 3104,
+      "u": 55,
+      "v": 63,
+      "length": 1127.68,
+      "average_time": 138.59,
+      "oneway": true,
+      "road_type": "primary"
+    },
+    {
+      "id": 3105,
+      "u": 56,
+      "v": 57,
+      "length": 1468.95,
+      "average_time": 139.57,
+      "oneway": false,
+      "road_type": "primary"
+    },
+    {
+      "id": 3106,
+      "u": 57,
+      "v": 58,
+      "length": 736.55,
+      "average_time": 45.72,
+      "oneway": false,
+      "road_type": "primary"
+    },
+    {
+      "id": 3107,
+      "u": 58,
+      "v": 59,
+      "length": 1311.67,
+      "average_time": 127.88,
+      "oneway": true,
+      "road_type": "local"
+    },
+    {
+      "id": 3108,
+      "u": 59,
+      "v": 60,
+      "length": 874.84,
+      "average_time": 61.56,
+      "oneway": true,
+      "road_type": "primary"
+    },
+    {
+      "id": 3109,
+      "u": 60,
+      "v": 61,
+      "length": 756.43,
+      "average_time": 86.44,
+      "oneway": false,
+      "road_type": "local"
+    },
+    {
+      "id": 3110,
+      "u": 61,
+      "v": 62,
+      "length": 854.45,
+      "average_time": 51.48,
+      "oneway": false,
+      "road_type": "secondary"
+    },
+    {
+      "id": 3111,
+      "u": 62,
+      "v": 63,
+      "length": 1440.3,
+      "average_time": 117.56,
+      "oneway": true,
+      "road_type": "secondary"
+    },
+    {
+      "id": 3112,
+      "u": 39,
+      "v": 36,
+      "length": 1102.65,
+      "average_time": 64.75,
+      "oneway": false,
+      "road_type": "local"
+    },
+    {
+      "id": 3113,
+      "u": 34,
+      "v": 63,
+      "length": 1100.41,
+      "average_time": 58.01,
+      "oneway": false,
+      "road_type": "tertiary"
+    },
+    {
+      "id": 3114,
+      "u": 32,
+      "v": 3,
+      "length": 546.12,
+      "average_time": 22.36,
+      "oneway": true,
+      "road_type": "tertiary"
+    },
+    {
+      "id": 3115,
+      "u": 5,
+      "v": 22,
+      "length": 1152.8,
+      "average_time": 58.3,
+      "oneway": false,
+      "road_type": "secondary"
+    },
+    {
+      "id": 3116,
+      "u": 55,
+      "v": 62,
+      "length": 1950.49,
+      "average_time": 114.4,
+      "oneway": false,
+      "road_type": "tertiary"
+    },
+    {
+      "id": 3117,
+      "u": 41,
+      "v": 13,
+      "length": 1772.37,
+      "average_time": 118.58,
+      "oneway": false,
+      "road_type": "tertiary"
+    },
+    {
+      "id": 3118,
+      "u": 51,
+      "v": 4,
+      "length": 1127.72,
+      "average_time": 76.62,
+      "oneway": false,
+      "road_type": "primary"
+    },
+    {
+      "id": 3119,
+      "u": 51,
+      "v": 0,
+      "length": 1452.26,
+      "average_time": 80.06,
+      "oneway": false,
+      "road_type": "primary"
+    },
+    {
+      "id": 3120,
+      "u": 24,
+      "v": 46,
+      "length": 1396.21,
+      "average_time": 79.89,
+      "oneway": false,
+      "road_type": "primary"
+    },
+    {
+      "id": 3121,
+      "u": 26,
+      "v": 34,
+      "length": 1278.75,
+      "average_time": 53.47,
+      "oneway": false,
+      "road_type": "local"
+    },
+    {
+      "id": 3122,
+      "u": 15,
+      "v": 3,
+      "length": 1957.03,
+      "average_time": 102.29,
+      "oneway": true,
+      "road_type": "secondary"
+    },
+    {
+      "id": 3123,
+      "u": 39,
+      "v": 1,
+      "length": 1283.6,
+      "average_time": 112.62,
+      "oneway": true,
+      "road_type": "local"
+    },
+    {
+      "id": 3124,
+      "u": 15,
+      "v": 19,
+      "length": 1197.4,
+      "average_time": 57.71,
+      "oneway": false,
+      "road_type": "local"
+    },
+    {
+      "id": 3125,
+      "u": 61,
+      "v": 60,
+      "length": 789.97,
+      "average_time": 43.24,
+      "oneway": false,
+      "road_type": "secondary"
+    },
+    {
+      "id": 3126,
+      "u": 17,
+      "v": 8,
+      "length": 842.0,
+      "average_time": 38.54,
+      "oneway": false,
+      "road_type": "tertiary"
+    },
+    {
+      "id": 3127,
+      "u": 34,
+      "v": 0,
+      "length": 852.54,
+      "average_time": 58.88,
+      "oneway": false,
+      "road_type": "secondary"
+    },
+    {
+      "id": 3128,
+      "u": 57,
+      "v": 61,
+      "length": 952.2,
+      "average_time": 52.09,
+      "oneway": false,
+      "road_type": "local"
+    },
+    {
+      "id": 3129,
+      "u": 41,
+      "v": 24,
+      "length": 1969.24,
+      "average_time": 144.99,
+      "oneway": false,
+      "road_type": "secondary"
+    },
+    {
+      "id": 3130,
+      "u": 52,
+      "v": 5,
+      "length": 909.08,
+      "average_time": 53.18,
+      "oneway": false,
+      "road_type": "local"
+    },
+    {
+      "id": 3131,
+      "u": 19,
+      "v": 63,
+      "length": 1943.72,
+      "average_time": 163.42,
+      "oneway": false,
+      "road_type": "primary"
+    },
+    {
+      "id": 3132,
+      "u": 56,
+      "v": 12,
+      "length": 1241.52,
+      "average_time": 73.66,
+      "oneway": true,
+      "road_type": "local"
+    },
+    {
+      "id": 3133,
+      "u": 19,
+      "v": 9,
+      "length": 1151.18,
+      "average_time": 46.91,
+      "oneway": false,
+      "road_type": "expressway"
+    },
+    {
+      "id": 3134,
+      "u": 50,
+      "v": 10,
+      "length": 1762.82,
+      "average_time": 77.37,
+      "oneway": false,
+      "road_type": "tertiary"
+    },
+    {
+      "id": 3135,
+      "u": 62,
+      "v": 4,
+      "length": 1387.94,
+      "average_time": 102.65,
+      "oneway": false,
+      "road_type": "secondary"
+    },
+    {
+      "id": 3136,
+      "u": 11,
+      "v": 55,
+      "length": 1965.34,
+      "average_time": 91.81,
+      "oneway": true,
+      "road_type": "local"
+    },
+    {
+      "id": 3137,
+      "u": 21,
+      "v": 38,
+      "length": 1845.48,
+      "average_time": 172.64,
+      "oneway": true,
+      "road_type": "tertiary"
+    },
+    {
+      "id": 3138,
+      "u": 45,
+      "v": 47,
+      "length": 1089.1,
+      "average_time": 79.71,
+      "oneway": false,
+      "road_type": "expressway"
+    },
+    {
+      "id": 3139,
+      "u": 23,
+      "v": 21,
+      "length": 680.11,
+      "average_time": 35.53,
+      "oneway": false,
+      "road_type": "expressway"
+    },
+    {
+      "id": 3140,
+      "u": 30,
+      "v": 63,
+      "length": 1860.53,
+      "average_time": 153.17,
+      "oneway": false,
+      "road_type": "tertiary"
+    },
+    {
+      "id": 3141,
+      "u": 58,
+      "v": 32,
+      "length": 1466.95,
+      "average_time": 62.47,
+      "oneway": false,
+      "road_type": "tertiary"
+    },
+    {
+      "id": 3142,
+      "u": 20,
+      "v": 9,
+      "length": 1106.77,
+      "average_time": 72.89,
+      "oneway": false,
+      "road_type": "local"
+    },
+    {
+      "id": 3143,
+      "u": 32,
+      "v": 58,
+      "length": 1752.49,
+      "average_time": 134.93,
+      "oneway": false,
+      "road_type": "local"
+    }
+  ]
+}

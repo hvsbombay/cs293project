@@ -1,0 +1,18 @@
+{
+  "orders": [
+    {
+      "order_id": 0,
+      "pickup": 1,
+      "dropoff": 7
+    },
+    {
+      "order_id": 1,
+      "pickup": 2,
+      "dropoff": 8
+    }
+  ],
+  "fleet": {
+    "num_delivery_guys": 2,
+    "depot_node": 0
+  }
+}

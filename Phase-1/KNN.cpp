@@ -19,7 +19,7 @@ vector<int> KNN::findKNearestEuclidean(double query_lat, double query_lon,
     for (int node_id : poi_nodes) {
         const Node* node = graph.getNode(node_id);
         if (node) {
-            double dist = Graph::euclideanDistance(query_lat, query_lon, node->lat, node->lon);
+            double dist = Graph::calculateDistance(query_lat, query_lon, node->lat, node->lon);
             distances.push_back({dist, node_id});
         }
     }
@@ -49,7 +49,7 @@ vector<int> KNN::findKNearestShortestPath(double query_lat, double query_lon,
     double min_euclidean = numeric_limits<double>::max();
     
     for (const auto& [node_id, node] : graph.getNodes()) {
-        double dist = Graph::euclideanDistance(query_lat, query_lon, node.lat, node.lon);
+        double dist = Graph::calculateDistance(query_lat, query_lon, node.lat, node.lon);
         if (dist < min_euclidean) {
             min_euclidean = dist;
             nearest_node = node_id;

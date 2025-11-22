@@ -1,0 +1,697 @@
+[
+  {
+    "name": "baseline",
+    "orders": [
+      {
+        "order_id": 1,
+        "pickup": 7,
+        "dropoff": 16
+      },
+      {
+        "order_id": 2,
+        "pickup": 25,
+        "dropoff": 37
+      },
+      {
+        "order_id": 3,
+        "pickup": 23,
+        "dropoff": 37
+      },
+      {
+        "order_id": 4,
+        "pickup": 19,
+        "dropoff": 45
+      },
+      {
+        "order_id": 5,
+        "pickup": 19,
+        "dropoff": 2
+      }
+    ],
+    "fleet": {
+      "num_delivery_guys": 2,
+      "depot_node": 0
+    }
+  },
+  {
+    "name": "balanced-medium",
+    "orders": [
+      {
+        "order_id": 100,
+        "pickup": 63,
+        "dropoff": 54
+      },
+      {
+        "order_id": 101,
+        "pickup": 43,
+        "dropoff": 26
+      },
+      {
+        "order_id": 102,
+        "pickup": 18,
+        "dropoff": 1
+      },
+      {
+        "order_id": 103,
+        "pickup": 37,
+        "dropoff": 56
+      },
+      {
+        "order_id": 104,
+        "pickup": 44,
+        "dropoff": 50
+      },
+      {
+        "order_id": 105,
+        "pickup": 48,
+        "dropoff": 63
+      },
+      {
+        "order_id": 106,
+        "pickup": 4,
+        "dropoff": 59
+      },
+      {
+        "order_id": 107,
+        "pickup": 39,
+        "dropoff": 48
+      },
+      {
+        "order_id": 108,
+        "pickup": 32,
+        "dropoff": 54
+      },
+      {
+        "order_id": 109,
+        "pickup": 58,
+        "dropoff": 19
+      },
+      {
+        "order_id": 110,
+        "pickup": 50,
+        "dropoff": 52
+      },
+      {
+        "order_id": 111,
+        "pickup": 15,
+        "dropoff": 39
+      },
+      {
+        "order_id": 112,
+        "pickup": 52,
+        "dropoff": 23
+      },
+      {
+        "order_id": 113,
+        "pickup": 15,
+        "dropoff": 41
+      },
+      {
+        "order_id": 114,
+        "pickup": 13,
+        "dropoff": 40
+      },
+      {
+        "order_id": 115,
+        "pickup": 17,
+        "dropoff": 44
+      },
+      {
+        "order_id": 116,
+        "pickup": 49,
+        "dropoff": 47
+      },
+      {
+        "order_id": 117,
+        "pickup": 50,
+        "dropoff": 43
+      },
+      {
+        "order_id": 118,
+        "pickup": 44,
+        "dropoff": 54
+      },
+      {
+        "order_id": 119,
+        "pickup": 9,
+        "dropoff": 41
+      }
+    ],
+    "fleet": {
+      "num_delivery_guys": 4,
+      "depot_node": 0
+    }
+  },
+  {
+    "name": "load-heavy",
+    "orders": [
+      {
+        "order_id": 500,
+        "pickup": 7,
+        "dropoff": 58
+      },
+      {
+        "order_id": 501,
+        "pickup": 41,
+        "dropoff": 42
+      },
+      {
+        "order_id": 502,
+        "pickup": 3,
+        "dropoff": 20
+      },
+      {
+        "order_id": 503,
+        "pickup": 51,
+        "dropoff": 29
+      },
+      {
+        "order_id": 504,
+        "pickup": 3,
+        "dropoff": 38
+      },
+      {
+        "order_id": 505,
+        "pickup": 24,
+        "dropoff": 47
+      },
+      {
+        "order_id": 506,
+        "pickup": 9,
+        "dropoff": 6
+      },
+      {
+        "order_id": 507,
+        "pickup": 59,
+        "dropoff": 19
+      },
+      {
+        "order_id": 508,
+        "pickup": 21,
+        "dropoff": 48
+      },
+      {
+        "order_id": 509,
+        "pickup": 27,
+        "dropoff": 12
+      },
+      {
+        "order_id": 510,
+        "pickup": 13,
+        "dropoff": 9
+      },
+      {
+        "order_id": 511,
+        "pickup": 51,
+        "dropoff": 35
+      },
+      {
+        "order_id": 512,
+        "pickup": 57,
+        "dropoff": 63
+      },
+      {
+        "order_id": 513,
+        "pickup": 24,
+        "dropoff": 34
+      },
+      {
+        "order_id": 514,
+        "pickup": 33,
+        "dropoff": 59
+      },
+      {
+        "order_id": 515,
+        "pickup": 18,
+        "dropoff": 54
+      },
+      {
+        "order_id": 516,
+        "pickup": 11,
+        "dropoff": 17
+      },
+      {
+        "order_id": 517,
+        "pickup": 59,
+        "dropoff": 53
+      },
+      {
+        "order_id": 518,
+        "pickup": 61,
+        "dropoff": 31
+      },
+      {
+        "order_id": 519,
+        "pickup": 62,
+        "dropoff": 52
+      },
+      {
+        "order_id": 520,
+        "pickup": 19,
+        "dropoff": 48
+      },
+      {
+        "order_id": 521,
+        "pickup": 56,
+        "dropoff": 22
+      },
+      {
+        "order_id": 522,
+        "pickup": 52,
+        "dropoff": 8
+      },
+      {
+        "order_id": 523,
+        "pickup": 30,
+        "dropoff": 62
+      },
+      {
+        "order_id": 524,
+        "pickup": 5,
+        "dropoff": 10
+      },
+      {
+        "order_id": 525,
+        "pickup": 49,
+        "dropoff": 62
+      },
+      {
+        "order_id": 526,
+        "pickup": 15,
+        "dropoff": 56
+      },
+      {
+        "order_id": 527,
+        "pickup": 44,
+        "dropoff": 47
+      },
+      {
+        "order_id": 528,
+        "pickup": 44,
+        "dropoff": 63
+      },
+      {
+        "order_id": 529,
+        "pickup": 26,
+        "dropoff": 62
+      },
+      {
+        "order_id": 530,
+        "pickup": 55,
+        "dropoff": 52
+      },
+      {
+        "order_id": 531,
+        "pickup": 36,
+        "dropoff": 24
+      },
+      {
+        "order_id": 532,
+        "pickup": 6,
+        "dropoff": 51
+      },
+      {
+        "order_id": 533,
+        "pickup": 26,
+        "dropoff": 1
+      },
+      {
+        "order_id": 534,
+        "pickup": 17,
+        "dropoff": 35
+      }
+    ],
+    "fleet": {
+      "num_delivery_guys": 3,
+      "depot_node": 0
+    }
+  },
+  {
+    "name": "driver-limited",
+    "orders": [
+      {
+        "order_id": 1000,
+        "pickup": 8,
+        "dropoff": 30
+      },
+      {
+        "order_id": 1001,
+        "pickup": 24,
+        "dropoff": 44
+      },
+      {
+        "order_id": 1002,
+        "pickup": 48,
+        "dropoff": 44
+      },
+      {
+        "order_id": 1003,
+        "pickup": 17,
+        "dropoff": 38
+      },
+      {
+        "order_id": 1004,
+        "pickup": 25,
+        "dropoff": 53
+      },
+      {
+        "order_id": 1005,
+        "pickup": 41,
+        "dropoff": 61
+      },
+      {
+        "order_id": 1006,
+        "pickup": 24,
+        "dropoff": 7
+      },
+      {
+        "order_id": 1007,
+        "pickup": 44,
+        "dropoff": 15
+      },
+      {
+        "order_id": 1008,
+        "pickup": 31,
+        "dropoff": 2
+      },
+      {
+        "order_id": 1009,
+        "pickup": 40,
+        "dropoff": 57
+      },
+      {
+        "order_id": 1010,
+        "pickup": 61,
+        "dropoff": 36
+      },
+      {
+        "order_id": 1011,
+        "pickup": 21,
+        "dropoff": 59
+      },
+      {
+        "order_id": 1012,
+        "pickup": 40,
+        "dropoff": 15
+      },
+      {
+        "order_id": 1013,
+        "pickup": 42,
+        "dropoff": 5
+      },
+      {
+        "order_id": 1014,
+        "pickup": 41,
+        "dropoff": 53
+      },
+      {
+        "order_id": 1015,
+        "pickup": 30,
+        "dropoff": 59
+      },
+      {
+        "order_id": 1016,
+        "pickup": 45,
+        "dropoff": 20
+      },
+      {
+        "order_id": 1017,
+        "pickup": 42,
+        "dropoff": 27
+      },
+      {
+        "order_id": 1018,
+        "pickup": 8,
+        "dropoff": 9
+      },
+      {
+        "order_id": 1019,
+        "pickup": 3,
+        "dropoff": 61
+      },
+      {
+        "order_id": 1020,
+        "pickup": 3,
+        "dropoff": 20
+      },
+      {
+        "order_id": 1021,
+        "pickup": 32,
+        "dropoff": 8
+      },
+      {
+        "order_id": 1022,
+        "pickup": 7,
+        "dropoff": 16
+      },
+      {
+        "order_id": 1023,
+        "pickup": 57,
+        "dropoff": 35
+      },
+      {
+        "order_id": 1024,
+        "pickup": 9,
+        "dropoff": 25
+      },
+      {
+        "order_id": 1025,
+        "pickup": 30,
+        "dropoff": 24
+      },
+      {
+        "order_id": 1026,
+        "pickup": 43,
+        "dropoff": 61
+      },
+      {
+        "order_id": 1027,
+        "pickup": 48,
+        "dropoff": 45
+      },
+      {
+        "order_id": 1028,
+        "pickup": 61,
+        "dropoff": 35
+      },
+      {
+        "order_id": 1029,
+        "pickup": 27,
+        "dropoff": 38
+      },
+      {
+        "order_id": 1030,
+        "pickup": 48,
+        "dropoff": 47
+      },
+      {
+        "order_id": 1031,
+        "pickup": 10,
+        "dropoff": 57
+      },
+      {
+        "order_id": 1032,
+        "pickup": 27,
+        "dropoff": 42
+      },
+      {
+        "order_id": 1033,
+        "pickup": 7,
+        "dropoff": 54
+      },
+      {
+        "order_id": 1034,
+        "pickup": 32,
+        "dropoff": 40
+      },
+      {
+        "order_id": 1035,
+        "pickup": 27,
+        "dropoff": 61
+      },
+      {
+        "order_id": 1036,
+        "pickup": 61,
+        "dropoff": 18
+      },
+      {
+        "order_id": 1037,
+        "pickup": 3,
+        "dropoff": 45
+      },
+      {
+        "order_id": 1038,
+        "pickup": 24,
+        "dropoff": 14
+      },
+      {
+        "order_id": 1039,
+        "pickup": 29,
+        "dropoff": 61
+      }
+    ],
+    "fleet": {
+      "num_delivery_guys": 2,
+      "depot_node": 0
+    }
+  },
+  {
+    "name": "high-fleet",
+    "orders": [
+      {
+        "order_id": 2000,
+        "pickup": 16,
+        "dropoff": 55
+      },
+      {
+        "order_id": 2001,
+        "pickup": 24,
+        "dropoff": 7
+      },
+      {
+        "order_id": 2002,
+        "pickup": 63,
+        "dropoff": 44
+      },
+      {
+        "order_id": 2003,
+        "pickup": 24,
+        "dropoff": 35
+      },
+      {
+        "order_id": 2004,
+        "pickup": 58,
+        "dropoff": 63
+      },
+      {
+        "order_id": 2005,
+        "pickup": 42,
+        "dropoff": 23
+      },
+      {
+        "order_id": 2006,
+        "pickup": 4,
+        "dropoff": 26
+      },
+      {
+        "order_id": 2007,
+        "pickup": 18,
+        "dropoff": 13
+      },
+      {
+        "order_id": 2008,
+        "pickup": 62,
+        "dropoff": 8
+      },
+      {
+        "order_id": 2009,
+        "pickup": 61,
+        "dropoff": 55
+      },
+      {
+        "order_id": 2010,
+        "pickup": 53,
+        "dropoff": 30
+      },
+      {
+        "order_id": 2011,
+        "pickup": 6,
+        "dropoff": 43
+      },
+      {
+        "order_id": 2012,
+        "pickup": 14,
+        "dropoff": 42
+      },
+      {
+        "order_id": 2013,
+        "pickup": 41,
+        "dropoff": 39
+      },
+      {
+        "order_id": 2014,
+        "pickup": 63,
+        "dropoff": 2
+      },
+      {
+        "order_id": 2015,
+        "pickup": 4,
+        "dropoff": 51
+      },
+      {
+        "order_id": 2016,
+        "pickup": 22,
+        "dropoff": 16
+      },
+      {
+        "order_id": 2017,
+        "pickup": 9,
+        "dropoff": 51
+      },
+      {
+        "order_id": 2018,
+        "pickup": 37,
+        "dropoff": 14
+      },
+      {
+        "order_id": 2019,
+        "pickup": 5,
+        "dropoff": 54
+      },
+      {
+        "order_id": 2020,
+        "pickup": 49,
+        "dropoff": 36
+      },
+      {
+        "order_id": 2021,
+        "pickup": 14,
+        "dropoff": 38
+      },
+      {
+        "order_id": 2022,
+        "pickup": 14,
+        "dropoff": 53
+      },
+      {
+        "order_id": 2023,
+        "pickup": 56,
+        "dropoff": 15
+      },
+      {
+        "order_id": 2024,
+        "pickup": 22,
+        "dropoff": 50
+      },
+      {
+        "order_id": 2025,
+        "pickup": 10,
+        "dropoff": 51
+      },
+      {
+        "order_id": 2026,
+        "pickup": 58,
+        "dropoff": 39
+      },
+      {
+        "order_id": 2027,
+        "pickup": 1,
+        "dropoff": 18
+      },
+      {
+        "order_id": 2028,
+        "pickup": 55,
+        "dropoff": 63
+      },
+      {
+        "order_id": 2029,
+        "pickup": 10,
+        "dropoff": 9
+      }
+    ],
+    "fleet": {
+      "num_delivery_guys": 6,
+      "depot_node": 0
+    }
+  }
+]
